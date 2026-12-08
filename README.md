@@ -182,7 +182,7 @@ Publish the website in the given URL.
 </html>
 
 ## OUTPUT:
-<img width="1108" height="641" alt="Screenshot 2026-12-05 113533" src="https://github.com/user-attachments/assets/ed55f8d0-1731-48bc-a284-47d50bd46fd4" />
+![alt text](<Screenshot 2026-12-09 000517.png>)
 
 
 
