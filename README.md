@@ -182,7 +182,7 @@ Publish the website in the given URL.
 </html>
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-09 000517.png>)
+<img width="511" height="372" alt="Screenshot 2026-12-06 010240"src="
 
 
 
